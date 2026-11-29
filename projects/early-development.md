@@ -1,6 +1,6 @@
 # Early Development
 
-**Current status:** Historical projects. The game releases and devlogs are still online.
+**Current status:** Historical projects. I started sharing these projects on itch.io when I was around 11. I keep the archive online so you can see how my work has changed since then. [Early games and devlogs on itch.io](https://aidnwastaken.itch.io/)
 
 I got started in early 2017 at age 7 by making Roblox games. The first ones were very basic, but they grew more complex over time as I learned more. At 9, I started scripting. I kept building Roblox games and later mixed in Unreal Engine 4, which was much tougher to learn. I made [Parkour Rage](https://aidnwastaken.itch.io/parkourrage) in Unreal Engine 4 for Mix and Game Jam 2020, and I also built [Speed Up](https://aidnwastaken.itch.io/herewegoagain), a first-person parkour prototype with custom rigging, sliding, and vaulting.
 
