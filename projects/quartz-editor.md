@@ -2,7 +2,7 @@
 
 **Current status:** In development. The project website is at [quartzeditor.com](https://quartzeditor.com), and the source code is private.
 
-Quartz Editor is a Premiere Pro editing assistant I am building for wedding films. Wedding shoots leave an editor with a lot of video clips to sort through. My goal is to run media analysis locally on the editor's computer so the tool can suggest ideas while the editor stays in control of the cut.
+I'm building Quartz Editor as a Premiere Pro assistant for people cutting footage from events, sports, family moments, and weddings. The goal is to analyze footage on your computer so it can help sort clips and suggest rough edits. You decide what makes the final cut.
 
 A key design choice is separating the code that makes suggestions from the code that checks and applies changes. It is like a helper writing notes on paper instead of grabbing the mouse and changing the timeline right away. Splitting those jobs makes it easier to check what a change will do before it touches a real project.
 
