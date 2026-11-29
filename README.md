@@ -13,9 +13,14 @@ I am Aiden Marcus Munoz. Some of the software I work on lives in private reposit
 
 ## Public Repositories
 
-- [quartz-canvas](https://github.com/aidenmarcus805-coder/quartz-canvas) — A public TypeScript project for local AI-assisted interface editing.
+- [quartz-canvas](https://github.com/aidenmarcus805-coder/quartz-canvas) — A local tool for AI-assisted UI edits. You can see the site live in a browser preview and select the element you want to change.
 - [quartz-photo-releases](https://github.com/aidenmarcus805-coder/quartz-photo-releases) — Signed public releases for Quartz Photo.
 - [ohsfinance](https://github.com/aidenmarcus805-coder/ohsfinance) — Public code for the OHS Finance Club website.
+
+## Other Builds
+
+- **Quartz web platform** — I built it with Next.js, TypeScript, Prisma, and PostgreSQL and hosted it on a Linux server. It handles onboarding, booking, and reporting.
+- **Repurposed laptop display** — I turned a laptop LCD panel into an external monitor by checking which hardware was compatible and wiring it up.
 
 ## How I Work Today
 
