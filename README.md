@@ -4,8 +4,8 @@ I am Aiden Marcus Munoz. Some of the software I work on lives in private reposit
 
 ## Project Notes
 
-- [Quartz Editor](projects/quartz-editor.md) — In development. A Premiere Pro editing assistant for wedding films that analyzes media locally and keeps the editor in control.
-- [Quartz Photo](projects/quartz-photo.md) — Signed public releases, private source. Experiments with RAW wedding photos, prior edits as references, and matching color across different camera sensors.
+- [Quartz Editor](projects/quartz-editor.md) — In development. I'm building a Premiere Pro assistant for events, sports, family moments, and weddings. It helps sort footage and suggest edits while the editor stays in control.
+- [Quartz Photo](projects/quartz-photo.md) — Signed public releases, private source. Experiments with RAW photos, prior edits as references, and matching color across different camera sensors.
 - [UMusicMail](projects/umusicmail.md) — Prototype. An independent project exploring secure music delivery with time-limited links, audio watermarking, delivery tracking, and AWS deployment.
 - [CrewNotice](projects/crewnotice.md) — In development. An offline-first tablet app in English and Spanish for filling out agricultural forms with spotty internet.
 - [Homelab](projects/homelab.md) — Ongoing setup. A repurposed Intel NUC running Ubuntu, Docker, deployments, a PostgreSQL database, and internal services.
