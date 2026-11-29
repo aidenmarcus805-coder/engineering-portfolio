@@ -6,10 +6,10 @@ I am Aiden Marcus Munoz. Some of the software I work on lives in private reposit
 
 - [Quartz Editor](projects/quartz-editor.md) — In development. I'm building a Premiere Pro assistant for events, sports, family moments, and weddings. It helps sort footage and suggest edits while the editor stays in control.
 - [Quartz Photo](projects/quartz-photo.md) — Signed public releases, private source. Experiments with RAW photos, prior edits as references, and matching color across different camera sensors.
-- [UMusicMail](projects/umusicmail.md) — Prototype. An independent project exploring secure music delivery with time-limited links, audio watermarking, delivery tracking, and AWS deployment.
+- [UMusicMail](projects/umusicmail.md) — Independent prototype. A StudioCDN alternative for record labels sharing unreleased tracks, with time-limited links, audio watermarking, and delivery tracking.
 - [CrewNotice](projects/crewnotice.md) — In development. An offline-first tablet app in English and Spanish for filling out agricultural forms with spotty internet.
 - [Homelab](projects/homelab.md) — Ongoing setup. A repurposed Intel NUC running Ubuntu, Docker, deployments, a PostgreSQL database, and internal services.
-- [Early Development](projects/early-development.md) — Archive and history. Games from 2020 in Unreal Engine 4, Roblox Lua scripts, and my first paid website in 2023.
+- [Early Development](projects/early-development.md) — I started scripting in Roblox at 9, later mixed in Unreal Engine 4, and built my first paid website in 2023.
 
 ## Public Repositories
 
